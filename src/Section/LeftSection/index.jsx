@@ -4,7 +4,7 @@ import Contact from "../Contact"
 
 const LeftSection = () => {
     return(
-        <div>
+        <div className='px-5'>
         <div className='sticky top-14 grid grid-rows-[35%_40%_25%] h-[90vh]'>
           <Header />
           <Navbar />
