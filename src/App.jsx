@@ -1,10 +1,10 @@
 import { useState } from 'react'
 import './App.css'
 
-import Header from './section/Header'
+import Header from './Section/Header'
 import Navbar from './section/Navbar'
-import Contact from './section/Contact'
-import LeftSection from './section/LeftSection'
+import Contact from './Section/Contact'
+import LeftSection from './Section/LeftSection'
 import RightSection from './section/RightSection'
 
 function App() {
