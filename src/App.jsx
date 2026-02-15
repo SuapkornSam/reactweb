@@ -2,10 +2,10 @@ import { useState } from 'react'
 import './App.css'
 
 import Header from './Section/Header'
-import Navbar from './section/Navbar'
+import Navbar from './Section/Navbar'
 import Contact from './Section/Contact'
 import LeftSection from './Section/LeftSection'
-import RightSection from './section/RightSection'
+import RightSection from './Section/RightSection'
 
 function App() {
   const [count, setCount] = useState(0)
